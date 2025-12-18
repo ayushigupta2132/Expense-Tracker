@@ -1,0 +1,32 @@
+[
+    {
+        "date": "2025-12-01",
+        "category": "Food",
+        "description": "Pizza,Burger",
+        "amount": 340.0
+    },
+    {
+        "date": "2025-12-04",
+        "category": "Travel",
+        "description": "Town",
+        "amount": 100.0
+    },
+    {
+        "date": "2025-12-04",
+        "category": "Clothing",
+        "description": "Sweaters,Pants",
+        "amount": 899.0
+    },
+    {
+        "date": "2025-12-06",
+        "category": "Rent",
+        "description": "Room",
+        "amount": 750.0
+    },
+    {
+        "date": "2025-12-12",
+        "category": "Food",
+        "description": "Party",
+        "amount": 600.0
+    }
+]
